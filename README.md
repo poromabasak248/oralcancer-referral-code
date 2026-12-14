@@ -22,7 +22,9 @@ change it to your own folder before running.
 ## Citation
 
 If you use this code, please cite the paper above and the Zenodo record
-of this repository.
+of this repository:
+
+DOI: https://doi.org/10.5281/zenodo.25187168
 
 ## License
 
